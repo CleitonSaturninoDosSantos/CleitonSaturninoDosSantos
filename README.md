@@ -8,7 +8,9 @@ Comecei no suporte técnico, investigando chamados e documentando soluções. Ho
 
 [Portfólio interativo](https://cleitonsaturninodossantos.github.io/) · [LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/)
 
-### Três problemas que explorei
+### Três estudos de caso · 9 cenários interativos
+
+Escolha uma pergunta e teste as opções no fim de cada estudo. Os exemplos usam dados simulados. Você pode comparar respostas HTTP, conferir os limites de um grupo de Auto Scaling ou acompanhar uma candidatura.
 
 | Pergunta | Minha contribuição |
 | --- | --- |
@@ -20,6 +22,8 @@ Comecei no suporte técnico, investigando chamados e documentando soluções. Ho
 <summary><strong>Read in English</strong></summary>
 
 I started in IT support, troubleshooting user issues and documenting solutions. I am studying Systems Analysis and Development at UNINTER, completed AWS re/Start at Escola da Nuvem and hold the AWS Certified Cloud Practitioner certification.
+
+Explore nine simulated scenarios across these three case studies. Select a case and try the options below the write-up.
 
 - [AWS lab](https://cleitonsaturninodossantos.github.io/?lang=en#aws) — I configured load balancing, health checks and scaling across two Availability Zones.
 - [Enrollment portal](https://cleitonsaturninodossantos.github.io/?lang=en#kadmus) — I analyzed the business impact of downtime and helped the Kadmus team design a cloud architecture.
