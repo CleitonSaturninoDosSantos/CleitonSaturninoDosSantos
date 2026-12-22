@@ -8,6 +8,12 @@ Comecei no suporte técnico, investigando chamados e documentando soluções. Ho
 
 [Portfólio interativo](https://cleitonsaturninodossantos.github.io/) · [LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/)
 
+### [AWS Cloud Labs](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs)
+
+Por que um balanceador ainda pode enviar tráfego a uma instância com falha? Explore a arquitetura do meu laboratório e reproduza nove rodadas de verificações HTTP em Python, sem precisar de uma conta AWS.
+
+[Código](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs/blob/main/lab.py) · [Resultados esperados](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs/blob/main/expected.tsv) · [Testes automatizados](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs/actions/workflows/verify.yml)
+
 ### Três estudos de caso · 9 cenários interativos
 
 Escolha uma pergunta e teste as opções no fim de cada estudo. Os exemplos usam dados simulados. Você pode comparar respostas HTTP, conferir os limites de um grupo de Auto Scaling ou acompanhar uma candidatura.
@@ -22,6 +28,8 @@ Escolha uma pergunta e teste as opções no fim de cada estudo. Os exemplos usam
 <summary><strong>Read in English</strong></summary>
 
 I started in IT support, troubleshooting user issues and documenting solutions. I am studying Systems Analysis and Development at UNINTER, completed AWS re/Start at Escola da Nuvem and hold the AWS Certified Cloud Practitioner certification.
+
+[AWS Cloud Labs](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs#english) includes a local Python demo of HTTP health checks and fail-open behavior, with six automated tests.
 
 Explore nine simulated scenarios across these three case studies. Select a case and try the options below the write-up.
 
