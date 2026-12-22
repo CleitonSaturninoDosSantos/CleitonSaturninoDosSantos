@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 200">
+<defs>
+<linearGradient id="sky"><stop stop-color="#071327"/><stop offset="1" stop-color="#132f6c"/></linearGradient>
+<pattern id="grid" width="20" height="20" patternUnits="userSpaceOnUse"><circle cx="2" cy="2" r="1" fill="#89bfff" opacity=".25"/></pattern>
+</defs>
+<rect width="960" height="200" fill="url(#sky)" rx="16"/>
+<rect width="960" height="200" fill="url(#grid)"/>
+<text x="42" y="96" font-family="Arial,sans-serif" font-size="54" fill="white" font-weight="700">Cleiton Saturnino</text>
+<text x="46" y="144" font-family="monospace" font-size="19" fill="#8ccfff" letter-spacing="3">CLOUD SUPPORT  /  AWS  /  IT</text>
+<g stroke="#76bdff" stroke-width="2" fill="#112856">
+<path d="M550 100H650L740 38H851L920 100L851 162H740L650 100H920" fill="none"/>
+<circle cx="650" cy="100" r="9"/><circle cx="851" cy="38" r="9"/><circle cx="851" cy="162" r="9"/>
+<circle cx="740" cy="100" r="7" fill="#ffbe66" stroke="none"><animate attributeName="cx" values="675;899;675" dur="7s" repeatCount="indefinite"/></circle></g></svg>
