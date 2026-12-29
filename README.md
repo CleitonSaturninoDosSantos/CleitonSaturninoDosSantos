@@ -1,72 +1,74 @@
-![Cleiton Saturnino • Cloud Support, AWS, Infraestrutura](header.svg)
+![Cleiton Saturnino • Cloud Support, AWS e Infraestrutura](header.svg)
 
 # Cleiton Saturnino dos Santos
 
-**Cloud Support · Suporte N1 · Infraestrutura de TI · AWS**  
-Bahia, Brasil 🇧🇷
+**Cloud Support · Suporte técnico N1 · Infraestrutura de TI**  
+Bahia, Brasil
 
-Comecei no suporte técnico, investigando chamados e documentando soluções. Hoje estudo como manter aplicações disponíveis, diagnosticar falhas e automatizar processos. Curso Análise e Desenvolvimento de Sistemas na UNINTER, concluí o AWS re/Start na Escola da Nuvem e tenho a certificação **AWS Certified Cloud Practitioner**.
+Comecei no suporte técnico investigando chamados e documentando soluções. Depois, na área comercial, aprendi a acompanhar o que acontece entre o primeiro contato de um cliente e o retorno da equipe. Hoje junto essas experiências para investigar problemas que atravessam mais de um sistema.
 
-[Portfólio interativo](https://cleitonsaturninodossantos.github.io/) · [LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/) · [GitHub](https://github.com/CleitonSaturninoDosSantos)
+Um exemplo vem da minha experiência com automação imobiliária. Se um corretor diz que o aviso de um novo contato não chegou, primeiro procuro o cadastro no CRM. Se encontro o registro, já sei onde concentrar a investigação. Confiro a execução do fluxo e o retorno do serviço de e-mail.
 
-## Foco técnico
+Sou **AWS Certified Cloud Practitioner**, concluí as 300 horas do **AWS re/Start** na Escola da Nuvem e curso **Análise e Desenvolvimento de Sistemas** na UNINTER. Busco oportunidades em suporte e infraestrutura com foco em AWS.
 
-| Área | Prática e tecnologias |
-| --- | --- |
-| Cloud e infraestrutura | AWS, VPC, EC2, Application Load Balancer, Auto Scaling, RDS, S3, CloudWatch e SNS |
-| Suporte e troubleshooting | Linux, HTTP, health checks, diagnóstico de rede, logs e automação de inicialização |
-| Automação e integração | Activepieces, Airtable, Tally, Google Sheets, Meta Ads, webhooks e notificações |
-| Arquitetura de software | APIs REST, Java, Spring Boot, JWT e isolamento multi-tenant em estudos de arquitetura |
-| Qualidade | Python, testes automatizados, Playwright e GitHub Actions |
+[Meu portfólio](https://cleitonsaturninodossantos.github.io/) · [LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/) · [E-mail](mailto:cleitonsaturninosantos@outlook.com)
 
-## Projetos selecionados
+## Cloud e suporte
 
-| Projeto | Minha contribuição | Evidência |
-| --- | --- | --- |
-| [AWS Cloud Labs](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs) | Laboratório orientado em AWS e simulador local em Python para investigar health checks, falhas consecutivas e recuperação de destinos HTTP. | [Código](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs/blob/main/lab.py) · [Testes CI](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs/actions/workflows/verify.yml) |
-| [Portal de matrículas na AWS](https://github.com/CleitonSaturninoDosSantos/aws-enrollment-platform) | TCC em equipe: análise do impacto de indisponibilidade e participação no desenho de uma arquitetura AWS para picos de matrícula. | [Arquitetura e validação](https://github.com/CleitonSaturninoDosSantos/aws-enrollment-platform/tree/main/docs) |
-| [CRM de Carreira](https://github.com/CleitonSaturninoDosSantos/career-crm-automation) | Projeto autoral: organização de oportunidades e candidaturas com Airtable e Google Sheets, critérios de triagem e prevenção de duplicidades. | [Arquitetura e validação](https://github.com/CleitonSaturninoDosSantos/career-crm-automation/tree/main/docs) |
-| [INPLANTA AI SDR](https://github.com/CleitonSaturninoDosSantos/inplanta-ai-sdr) | Captação de leads de Meta Ads por Google Sheets e Tally, centralização no Airtable via Activepieces. O atendimento por WhatsApp segue em desenvolvimento. | [Arquitetura e validação](https://github.com/CleitonSaturninoDosSantos/inplanta-ai-sdr/tree/main/docs) |
-| [CRM Kadmus SaaS](https://github.com/CleitonSaturninoDosSantos/kadmus-crm-saas) | Estudo de arquitetura multi-tenant com interface JavaScript, API REST em Spring Boot e autenticação JWT. | [Arquitetura e validação](https://github.com/CleitonSaturninoDosSantos/kadmus-crm-saas/tree/main/docs) |
+### [AWS Cloud Labs](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs)
 
-## Como interpretar estes projetos
+No laboratório orientado do Cloud Trilhas, configurei uma aplicação web na região de Ohio. Distribuí as instâncias EC2 em duas zonas de disponibilidade, configurei o balanceador, o Auto Scaling e o monitoramento no CloudWatch.
 
-- **Implementado e testável neste GitHub:** o simulador Python do AWS Cloud Labs e a experiência interativa do portfólio.
-- **Prática em laboratório ou trabalho em equipe:** a infraestrutura AWS do laboratório e a proposta do portal de matrículas.
-- **Automação descrita e configurada fora deste repositório:** CRM de Carreira e captação da INPLANTA; os dados operacionais e credenciais não são publicados.
-- **Arquitetura conceitual:** CRM Kadmus SaaS. O backend completo e os testes de isolamento ainda não estão neste repositório.
+Para mostrar como investigo uma falha intermitente, preparei um exemplo em Python. Nas rodadas 2 e 3, um servidor devolve o mesmo erro 503. Na terceira, ele sai da seleção. O histórico das verificações explica a diferença.
 
-As simulações do portfólio usam dados fictícios. Não publico currículos, contatos de recrutadores, dados de leads, tokens, arquivos de ambiente ou comprovantes pessoais.
+[Simulação no navegador](https://cleitonsaturninodossantos.github.io/#aws) · [Código em Python](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs/blob/main/lab.py) · [Modelo CloudFormation](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs/blob/main/infra/ohio.json) · [Testes](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs/actions/workflows/verify.yml)
 
-## Qualidade e colaboração
+### [Portal de matrículas na AWS](https://github.com/CleitonSaturninoDosSantos/aws-enrollment-platform)
 
-- [Portfólio e testes de navegador](https://github.com/CleitonSaturninoDosSantos/cleitonsaturninodossantos.github.io/actions)
-- [Testes do AWS Cloud Labs](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs/actions)
-- Os repositórios com documentação técnica incluem verificação automática de links locais, blocos de código e padrões óbvios de credenciais.
+No TCC da Escola da Nuvem, fiquei responsável por apresentar o problema de negócio da Escola Tech Protagon. Analisei o que a escola poderia perder se o formulário travasse justamente na hora de confirmar a matrícula. Com a equipe Kadmus, participei da proposta de arquitetura com duas zonas, EC2 Auto Scaling de 2 a 6 instâncias e RDS MySQL Multi-AZ.
 
-## Contato
+[Minha parte no TCC](https://github.com/CleitonSaturninoDosSantos/aws-enrollment-platform#o-que-apresentei) · [Arquitetura proposta](https://github.com/CleitonSaturninoDosSantos/aws-enrollment-platform/blob/main/docs/architecture.md) · [Simulação de capacidade](https://cleitonsaturninodossantos.github.io/#kadmus)
 
-[LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/) · [Portfólio](https://cleitonsaturninodossantos.github.io/) · [E-mail](mailto:cleitonsaturninosantos@outlook.com)
+## Automação e sistemas
+
+### [INPLANTA AI SDR](https://github.com/CleitonSaturninoDosSantos/inplanta-ai-sdr)
+
+Para a equipe comercial da INPLANTA Imóveis, em Belo Horizonte, configurei dois caminhos dos anúncios do Meta Ads até a mesma base no Airtable. Integrei Google Sheets e Tally ao Activepieces e usei JavaScript para padronizar os campos. A captação está configurada. O assistente de qualificação pelo WhatsApp continua em desenvolvimento.
+
+[Exemplo de cadastro e atualização](https://github.com/CleitonSaturninoDosSantos/inplanta-ai-sdr/blob/main/exemplos/central.cjs) · [Simulação do atendimento](https://cleitonsaturninodossantos.github.io/#inplanta)
+
+### [CRM de Carreira](https://github.com/CleitonSaturninoDosSantos/career-crm-automation)
+
+Adaptei o acompanhamento de vendas à minha busca por emprego. Organizei vagas e candidaturas em tabelas diferentes no Airtable, usei Google Sheets para os controles e incluí o Outlook no acompanhamento. Assim consigo distinguir uma oportunidade que salvei de uma candidatura que já enviei.
+
+[Meu fluxo de trabalho](https://github.com/CleitonSaturninoDosSantos/career-crm-automation/blob/main/docs/architecture.md) · [Exemplo de uma vaga repetida](https://cleitonsaturninodossantos.github.io/#crm)
+
+### [CRM Kadmus SaaS](https://github.com/CleitonSaturninoDosSantos/kadmus-crm-saas)
+
+Desenhei um CRM para equipes comerciais de empresas diferentes. Usei dois contatos com o mesmo número para explicar como eu separaria as carteiras. No estudo de arquitetura, propus uma interface em JavaScript e uma API REST em Java com Spring Boot e JWT. A demonstração usa dados fictícios.
+
+[Regras de acesso que defini](https://github.com/CleitonSaturninoDosSantos/kadmus-crm-saas/blob/main/docs/architecture.md) · [Exemplo do contato 42](https://cleitonsaturninodossantos.github.io/#saas)
+
+## Meu portfólio por dentro
+
+Publiquei os cinco exemplos em português e inglês no GitHub Pages. Usei HTML, CSS, JavaScript, SVG e WebGL para a apresentação e incluí controles de movimento. Verifico os cenários com Node.js e testo a navegação com Playwright no GitHub Actions.
+
+[Código do portfólio](https://github.com/CleitonSaturninoDosSantos/cleitonsaturninodossantos.github.io) · [Testes de navegador](https://github.com/CleitonSaturninoDosSantos/cleitonsaturninodossantos.github.io/actions/workflows/check.yml)
 
 <details>
 <summary><strong>English</strong></summary>
 
-# Cleiton Saturnino dos Santos
+### About me
 
-**Cloud Support · IT Support · AWS Infrastructure**  
-Bahia, Brazil
+I started in IT support, troubleshooting incidents and documenting solutions. In sales operations, I learned to trace a customer's journey across several systems. I am now looking for cloud support and infrastructure opportunities in Brazil.
 
-I started in IT support, troubleshooting incidents and documenting solutions. I am studying Systems Analysis and Development at UNINTER, completed AWS re/Start at Escola da Nuvem, and hold the **AWS Certified Cloud Practitioner** certification.
+I hold the AWS Certified Cloud Practitioner certification, completed AWS re/Start at Escola da Nuvem and study Systems Analysis and Development at UNINTER.
 
-My work focuses on cloud infrastructure, technical troubleshooting, workflow automation and software architecture. The repositories distinguish hands-on labs, team capstones, external workflow configurations and conceptual designs.
-
-### Selected work
-
-- **AWS Cloud Labs:** a guided AWS lab plus a local Python model of HTTP health checks, consecutive failures and recovery. Includes automated tests.
-- **Enrollment portal:** team capstone architecture study for an AWS-based enrollment portal. The architecture is a proposal, not a production deployment.
-- **Career CRM:** personal workflow design for job-opening triage, duplicate detection and application tracking.
-- **INPLANTA AI SDR:** Meta Ads lead intake through Google Sheets and Tally, centralized in Airtable with Activepieces. WhatsApp automation is still in development.
-- **Kadmus CRM SaaS:** conceptual multi-tenant design using JavaScript, Spring Boot REST APIs and JWT. The complete backend is not part of this repository.
+- In [AWS Cloud Labs](https://cleitonsaturninodossantos.github.io/?lang=en#aws), I show how I investigate a failed health check.
+- For my [team capstone](https://cleitonsaturninodossantos.github.io/?lang=en#kadmus), I presented the enrollment problem and helped design the AWS architecture.
+- At [INPLANTA](https://cleitonsaturninodossantos.github.io/?lang=en#inplanta), I configured two paths for capturing leads and designed a qualification flow.
+- In my [Career CRM](https://cleitonsaturninodossantos.github.io/?lang=en#crm), I track job openings and applications separately.
+- In the [Kadmus CRM design](https://cleitonsaturninodossantos.github.io/?lang=en#saas), I illustrate how I would isolate customer records across organizations.
 
 [Interactive portfolio](https://cleitonsaturninodossantos.github.io/?lang=en) · [LinkedIn](https://www.linkedin.com/in/cleitonsaturnino/)
 
