@@ -11,7 +11,7 @@
 **Suporte em nuvem · AWS · Automação comercial**  
 Bahia, Brasil
 
-Em Pedra Azul, Minas Gerais, vendi na feira. Também trabalhei em lanchonete, locadora e bar. Fui corretor de imóveis e empreendi no marketing. Em cada trabalho, minha curiosidade me levava a descobrir como as coisas funcionavam.
+Minha história começa em Pedra Azul, Minas Gerais. Vendi na feira. Também trabalhei em lanchonete, locadora e bar. Fui corretor de imóveis e empreendi no marketing. Em cada trabalho, minha curiosidade me levava a descobrir como as coisas funcionavam.
 
 Na corretagem, se um cliente pedia uma visita e o telefone do corretor não tocava, eu queria descobrir o que tinha acontecido. Hoje, como prestador de serviços de tecnologia, consigo seguir o caminho do formulário até o CRM, conferir os registros e testar a correção. É esse raciocínio que levo para os chamados de suporte em AWS.
 
