@@ -8,12 +8,32 @@
 
 # Cleiton Saturnino dos Santos
 
-**Cloud Support · Suporte técnico N1 · Infraestrutura de TI**  
+**Suporte em nuvem · AWS · Automação comercial**  
 Bahia, Brasil
 
-Comecei no suporte técnico investigando chamados e documentando soluções. Quando passei a trabalhar com vendas, aprendi a acompanhar o caminho do cliente entre o anúncio e o atendimento. Hoje uso as duas experiências para descobrir onde um processo parou e o que preciso verificar para fazê-lo funcionar de novo.
+Em Pedra Azul, Minas Gerais, vendi na feira. Também trabalhei em lanchonete, locadora e bar. Fui corretor de imóveis e empreendi no marketing. Em cada trabalho, minha curiosidade me levava a descobrir como as coisas funcionavam.
 
-Sou **AWS Certified Cloud Practitioner**, concluí as 300 horas do **AWS re/Start** na Escola da Nuvem e curso **Análise e Desenvolvimento de Sistemas** na UNINTER. Busco oportunidades em suporte e infraestrutura com foco em AWS.
+Na corretagem, se um cliente pedia uma visita e o telefone do corretor não tocava, eu queria descobrir o que tinha acontecido. Hoje, como prestador de serviços de tecnologia, consigo seguir o caminho do formulário até o CRM, conferir os registros e testar a correção. É esse raciocínio que levo para os chamados de suporte em AWS.
+
+Quero aprofundar minha experiência em operações de nuvem e, no futuro, trabalhar com pré-vendas técnicas como **Sales Engineer**.
+
+[Minha história](https://www.instagram.com/p/DfmZTjSFTjs/) · [Como trabalho](https://cleitonsaturninodossantos.github.io/#about)
+
+## Minha formação
+
+<p>
+  <a href="https://cleitonsaturninodossantos.github.io/#formacao"><img src="https://cleitonsaturninodossantos.github.io/assets/aws-certified-cloud-practitioner.webp" width="19%" alt="AWS Certified Cloud Practitioner"></a>
+  <a href="https://cleitonsaturninodossantos.github.io/#formacao"><img src="https://cleitonsaturninodossantos.github.io/assets/aws-re-start-graduate.webp" width="19%" alt="AWS re/Start Graduate"></a>
+  <a href="https://cleitonsaturninodossantos.github.io/assets/escola-da-nuvem.pdf"><img src="https://cleitonsaturninodossantos.github.io/assets/certificado.jpg" width="46%" alt="Certificado da Escola da Nuvem, 300 horas, abrir PDF"></a>
+</p>
+
+**AWS Certified Cloud Practitioner.** Aprendi a comparar opções de computação e armazenamento, explicar a divisão de responsabilidades entre a AWS e o cliente e identificar o que pesa na conta.
+
+**AWS re/Start Graduate.** Nos laboratórios, configurei redes e servidores Linux. No [AWS Cloud Labs](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs), mostro como investigo a perda de tráfego em uma instância.
+
+**Escola da Nuvem · [Certificado de 300 horas](https://cleitonsaturninodossantos.github.io/assets/escola-da-nuvem.pdf).** Concluí o programa AWS re/Start, Inteligência Artificial e No Code em 14/12/2026. Aprendi a mapear um processo, conectar formulários a bases de dados e testar o que acontece quando o mesmo contato chega duas vezes.
+
+**UNINTER · Análise e Desenvolvimento de Sistemas, em andamento.** Estudo programação, modelagem e bancos de dados. Uso esses fundamentos para separar regras de negócio, como o acesso às carteiras de clientes, da forma como os dados aparecem na tela.
 
 ## Meus projetos
 
@@ -60,9 +80,9 @@ Publiquei as cinco simulações em português e inglês no GitHub Pages. Usei HT
 
 ### About me
 
-I started in IT support, troubleshooting incidents and documenting solutions. In sales operations, I learned to trace a customer's journey across several systems. I am now looking for cloud support and infrastructure opportunities in Brazil.
+I grew curious about how systems work while moving from market stalls in Pedra Azul, Brazil, to real estate and marketing. Today I provide AWS support and sales automation services. My goal is to deepen my experience in cloud operations and move into sales engineering.
 
-I hold the AWS Certified Cloud Practitioner certification, completed AWS re/Start at Escola da Nuvem and study Systems Analysis and Development at UNINTER.
+I hold the AWS Certified Cloud Practitioner certification and am an AWS re/Start Graduate. I completed a 300-hour cloud, AI and no-code program at Escola da Nuvem and am pursuing a degree in Systems Analysis and Development at UNINTER. [Explore my training and projects](https://cleitonsaturninodossantos.github.io/?lang=en#formacao).
 
 - In [AWS Cloud Labs](https://cleitonsaturninodossantos.github.io/?lang=en#aws), I show how I investigate a failed health check.
 - For my [team capstone](https://cleitonsaturninodossantos.github.io/?lang=en#kadmus), I presented the enrollment problem and helped design the AWS architecture.
