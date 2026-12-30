@@ -22,16 +22,28 @@ Quero aprofundar minha experiência em operações de nuvem e, no futuro, trabal
 ## Minha formação
 
 <p>
-  <a href="https://cleitonsaturninodossantos.github.io/#formacao"><img src="https://cleitonsaturninodossantos.github.io/assets/aws-certified-cloud-practitioner.webp" width="19%" alt="AWS Certified Cloud Practitioner"></a>
-  <a href="https://cleitonsaturninodossantos.github.io/#formacao"><img src="https://cleitonsaturninodossantos.github.io/assets/aws-re-start-graduate.webp" width="19%" alt="AWS re/Start Graduate"></a>
+  <a href="https://cleitonsaturninodossantos.github.io/assets/aws-certified-cloud-practitioner.webp"><img src="https://cleitonsaturninodossantos.github.io/assets/aws-certified-cloud-practitioner.webp" width="19%" alt="AWS Certified Cloud Practitioner"></a>
+  <a href="https://cleitonsaturninodossantos.github.io/assets/aws-re-start-graduate.webp"><img src="https://cleitonsaturninodossantos.github.io/assets/aws-re-start-graduate.webp" width="19%" alt="AWS re/Start Graduate"></a>
   <a href="https://cleitonsaturninodossantos.github.io/assets/escola-da-nuvem.pdf"><img src="https://cleitonsaturninodossantos.github.io/assets/certificado.jpg" width="46%" alt="Certificado da Escola da Nuvem, 300 horas, abrir PDF"></a>
 </p>
 
-**AWS Certified Cloud Practitioner.** Aprendi a comparar opções de computação e armazenamento, explicar a divisão de responsabilidades entre a AWS e o cliente e identificar o que pesa na conta.
+**AWS Certified Cloud Practitioner · 2026**
 
-**AWS re/Start Graduate.** Nos laboratórios, configurei redes e servidores Linux. No [AWS Cloud Labs](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs), mostro como investigo a perda de tráfego em uma instância.
+Aprendi a comparar opções de computação e armazenamento, explicar a divisão de responsabilidades entre a AWS e o cliente e identificar o que pesa na conta.
 
-**Escola da Nuvem · [Certificado de 300 horas](https://cleitonsaturninodossantos.github.io/assets/escola-da-nuvem.pdf).** Concluí o programa AWS re/Start, Inteligência Artificial e No Code em 14/12/2026. Aprendi a mapear um processo, conectar formulários a bases de dados e testar o que acontece quando o mesmo contato chega duas vezes.
+[Abrir badge](https://cleitonsaturninodossantos.github.io/assets/aws-certified-cloud-practitioner.webp) · [Validar no Credly](https://www.credly.com/badges/87ddc77c-ed7f-4650-8eec-42a88296099a)
+
+**AWS re/Start Graduate · 2026**
+
+Nos laboratórios, configurei redes e servidores Linux. No [AWS Cloud Labs](https://github.com/CleitonSaturninoDosSantos/aws-cloud-labs), mostro como investigo a perda de tráfego em uma instância.
+
+[Abrir badge](https://cleitonsaturninodossantos.github.io/assets/aws-re-start-graduate.webp) · [Validar no Credly](https://www.credly.com/badges/82ac451e-3ea3-46c3-bb01-cd5326195b11)
+
+**Escola da Nuvem · Certificado de 300 horas · 2026**
+
+Concluí o programa AWS re/Start, Inteligência Artificial e No Code em 14/12/2026. Aprendi a mapear um processo, conectar formulários a bases de dados e testar o que acontece quando o mesmo contato chega duas vezes.
+
+[Abrir certificado](https://cleitonsaturninodossantos.github.io/assets/escola-da-nuvem.pdf) · [Validar na Escola da Nuvem](https://cursos.escoladanuvem.org/credential-validation) · Código `95PCLPSEDWZVI`
 
 **UNINTER · Análise e Desenvolvimento de Sistemas, em andamento.** Estudo programação, modelagem e bancos de dados. Uso esses fundamentos para separar regras de negócio, como o acesso às carteiras de clientes, da forma como os dados aparecem na tela.
 
