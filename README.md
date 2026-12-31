@@ -11,9 +11,13 @@
 **Suporte em nuvem · AWS · Automação comercial**  
 Bahia, Brasil
 
+Na Solution T.I., fiz triagem de chamados, investiguei incidentes de suporte N1 e documentei soluções. No laboratório AWS, testei o que acontece quando um servidor deixa de responder. Na INPLANTA, integrei dois formulários ao CRM da equipe comercial.
+
+[Simular falha na AWS](https://cleitonsaturninodossantos.github.io/#aws) · [Ver a integração da INPLANTA](https://cleitonsaturninodossantos.github.io/#inplanta) · [Conhecer o TCC em equipe](https://cleitonsaturninodossantos.github.io/#kadmus)
+
 Minha história começa em Pedra Azul, Minas Gerais. Vendi na feira. Também trabalhei em lanchonete, locadora e bar. Fui corretor de imóveis e empreendi no marketing. Em cada trabalho, minha curiosidade me levava a descobrir como as coisas funcionavam.
 
-Na corretagem, se um cliente pedia uma visita e o telefone do corretor não tocava, eu queria descobrir o que tinha acontecido. Hoje, como prestador de serviços de tecnologia, consigo seguir o caminho do formulário até o CRM, conferir os registros e testar a correção. É esse raciocínio que levo para os chamados de suporte em AWS.
+Na corretagem, se um cliente pedia uma visita e o telefone do corretor não tocava, eu queria descobrir o que tinha acontecido. Hoje, como prestador de serviços de tecnologia, consigo seguir o caminho do formulário até o CRM, conferir os registros e testar a correção. É esse raciocínio que aplico aos exercícios de diagnóstico na AWS.
 
 Quero aprofundar minha experiência em operações de nuvem e, no futuro, trabalhar com pré-vendas técnicas como **Sales Engineer**.
 
@@ -92,7 +96,7 @@ Publiquei as cinco simulações em português e inglês no GitHub Pages. Usei HT
 
 ### About me
 
-I grew curious about how systems work while moving from market stalls in Pedra Azul, Brazil, to real estate and marketing. Today I provide AWS support and sales automation services. My goal is to deepen my experience in cloud operations and move into sales engineering.
+I grew curious about how systems work while moving from market stalls in Pedra Azul, Brazil, to real estate and marketing. I handled first-line support at Solution T.I., practiced troubleshooting in an AWS lab and connected two lead sources to INPLANTA’s CRM. My goal is to deepen my experience in cloud operations and move into sales engineering.
 
 I hold the AWS Certified Cloud Practitioner certification and am an AWS re/Start Graduate. I completed a 300-hour cloud, AI and no-code program at Escola da Nuvem and am pursuing a degree in Systems Analysis and Development at UNINTER. [Explore my training and projects](https://cleitonsaturninodossantos.github.io/?lang=en#formacao).
 
